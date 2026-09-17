@@ -864,6 +864,7 @@ A = \begin{bmatrix}
 -2 & 8 & -4
 \end{bmatrix}
 
+\quad \quad \quad
 b = \begin{bmatrix}
 3 \\
 -7 \\
