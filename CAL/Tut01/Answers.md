@@ -113,7 +113,7 @@ Consider $r_2$, this row is equivalent to the equation $(6 - 3h)y = -4$ where y 
 
 $\Rightarrow 6 - 3h \ne 0$ to make the $(6 - 3h)y = -4$ exists $\Rightarrow h \ne 2$
 
-# Excercise 25: Find an equation involving $g, h, k$ to make the matrix consistent
+## Excercise 25: Find an equation involving $g, h, k$ to make the matrix consistent
 
 $$
 \begin{bmatrix}
