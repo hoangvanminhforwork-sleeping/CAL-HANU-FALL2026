@@ -92,14 +92,28 @@ $AB = A \begin{bmatrix} \mathbf{b_1} & \mathbf{b_2} & ... \end{bmatrix} = \begin
 So it is easy to see that two first columns of matrix $AB$ will be equal to each other
 
 ## Problem 23
-Suppose $C \cdot A = I_n$ (the $n \times n$ identity matrix). Show that the equation $A\mathbf{x} = \mathbf{0}$ has only the trivial solution. Explain why $A$ cannot have more columns than rows.
+Suppose $CA = I_n$ (the $n \times n$ identity matrix). Show that the equation $A\mathbf{x} = \mathbf{0}$ has only the trivial solution. Explain why $A$ cannot have more columns than rows.
+
+Suppose that $A \mathbf{x} = 0 \xrightarrow{} CA\mathbf{x} = C0 = 0 $
+
+However, according to the asssociative law $A(BC) = (AB)C$ and $CA = I_n$
+
+So $CAx = 0 \Leftrightarrow (CA)x = 0 \Leftrightarrow I_nx = 0 \Leftrightarrow x = 0$ (trivial solution)
+
+**Why $A$ cannot have more columns than rows**
+Suppose $A$ has the size of $m \times n$ and $n > m$, so $A \mathbf{x} = 0$ always have free variables, which means $A \mathbf{x} = 0$ have at least non-trivial solution => Contradicts with previous formal proof ($A \mathbf{x} = 0$)
+
 
 ## Problem 24
 Suppose $AD = I_m$ (the $m \times m$ identity matrix). Show that for any $\mathbf{b}$ in $\mathbb{R}^m$, the equation $A\mathbf{x} = \mathbf{b}$ has a solution. [Hint: Think about the equation $AD\mathbf{b} = \mathbf{b}$.] Explain why $A$ cannot have more rows than columns.
 
-In Exercises 28, view vectors in $\mathbb{R}^n$ as $n \times 1$ matrices. For $\mathbf{u}$ and $\mathbf{v}$ in $\mathbb{R}^n$, the matrix product $\mathbf{u}^T\mathbf{v}$ is a $1 \times 1$ matrix, called the scalar product, or inner product, of $\mathbf{u}$ and $\mathbf{v}$. It is usually written as a single real number without brackets. The matrix product $\mathbf{u}\mathbf{v}^T$ is an $n \times n$ matrix, called the outer product of $\mathbf{u}$ and $\mathbf{v}$. The products $\mathbf{u}^T\mathbf{v}$ and $\mathbf{u}\mathbf{v}^T$ will appear later in the text.
+Because $AD = I_m$, therefore, the size of the matrix $A$ could be $q \times m$ and the size of matrix $D$ could be $m \times p$
+
+$\forall b \in \mathbb{R}^m, \exists x, A \mathbf{x} = b \xrightarrow{} x \in \mathbb{R}^m$
 
 ## Problem 28
+In Exercises 28, view vectors in $\mathbb{R}^n$ as $n \times 1$ matrices. For $\mathbf{u}$ and $\mathbf{v}$ in $\mathbb{R}^n$, the matrix product $\mathbf{u}^T\mathbf{v}$ is a $1 \times 1$ matrix, called the scalar product, or inner product, of $\mathbf{u}$ and $\mathbf{v}$. It is usually written as a single real number without brackets. The matrix product $\mathbf{u}\mathbf{v}^T$ is an $n \times n$ matrix, called the outer product of $\mathbf{u}$ and $\mathbf{v}$. The products $\mathbf{u}^T\mathbf{v}$ and $\mathbf{u}\mathbf{v}^T$ will appear later in the text.
+
 If $\mathbf{u}$ and $\mathbf{v}$ are in $\mathbb{R}^n$, how are $\mathbf{u}^T\mathbf{v}$ and $\mathbf{v}^T\mathbf{u}$ related? How are $\mathbf{u}\mathbf{v}^T$ and $\mathbf{v}\mathbf{u}^T$ related?
 
 ## Problem 29
